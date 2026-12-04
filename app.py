@@ -6,14 +6,14 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hellos World from Platform Engineering!"
+    return "Hellos World from Platform Engineering! from VCET"
 
 
 @app.route("/health")
 def health():
     return {
         "application": "Platform Engineering Demo",
-        "status": "UP"
+        "status": "UPjufjffuf"
     }
 
 
