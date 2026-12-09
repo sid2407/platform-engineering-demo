@@ -13,8 +13,9 @@ def home():
 def health():
     return {
         "application": "Platform Engineering Demo",
-        "status": "UPjufjffuf"
+        "status": "UP"
     }
+   
 
 
 if __name__ == "__main__":
