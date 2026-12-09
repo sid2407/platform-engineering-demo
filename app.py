@@ -13,7 +13,7 @@ def home():
 def health():
     return {
         "application": "Platform Engineering Demo",
-        "status": "UP"
+        "status": "UPsss"
     }
    
 
